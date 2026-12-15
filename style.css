@@ -1,8 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
 * {
     margin: 0;
     padding: 0;
-    font-weight: normal;
     box-sizing: border-box;
     font-family: "Poppins", sans-serif;
 }
@@ -11,243 +12,163 @@ body {
     width: 100%;
     height: 100%;
     cursor: pointer;
+    color: #21251f;
 }
 
-body .section_01  {
+body .section_01 {
     width: 100%;
-    height: 225vh;
-    padding: 0 50px;
+    height: 200vh;
 }
 
 body .section_01 .navigation {
     width: 100%;
-    height: 15vh;
+    height: 10vh;
     display: flex;
+    padding: 0 80px;
+    border: 2px solid #d6d6d6;
+    border-top: none;
+    border-left: none;
+    border-right: none;
     align-items: center;
     justify-content: space-between;
-
 }
 
 body .section_01 .navigation .logo {
-    width: 20%;
-    height: 10vh;
-    color: blue;
-    display: flex;
-    align-items: center;
-    justify-content: start;
+    width: 10%;
+    height: 7vh;
+    align-content: center;
   
 }
 
-body .section_01 .navigation .logo .icon {
-    font-size: 2em;
-    margin-right: 1px;
-}
-
-body .section_01 .navigation .logo h3 {
-    font-weight: 500;
-}
-
 body .section_01 .navigation nav {
-    width: 50%;
-    height: 10vh;
+    width: 35%;
+    height: 7vh;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-around;
     
 }
 
-body .section_01 .navigation nav  a {
+body .section_01 .navigation nav a {
     color: black;
-    transition: .5s;
-    font-size: 1.1em;
     text-decoration: none;
 }
 
 body .section_01 .navigation nav a:hover {
-    color: blue;
+    color: #f1e7c9;
 }
 
 body .section_01 .navigation .btn {
-    height: 6vh;
-    width: 130px;
-    border: none;
-    display: flex;
+    width: 150px;
+    height: 45px;
     transition: .5s;
-    border-radius: 20px;
-    align-items: center;
-    justify-content: center;
-    background-color: blue;
+    text-align: center;
+    align-content: center;
+    background-color: #21251f;
 }
 
 body .section_01 .navigation .btn:hover {
     background: transparent;
-    border: 2px solid blue;
+    border: 2px solid #21251f;
 }
 
-body .section_01 .navigation .btn h3 {
-    font-size: 1em;
-    color: white;
-    padding: 10px;
+body .section_01 .navigation .btn a {
+    padding: 20px;
+    transition: .5s;
+    color: #f1e7c9;
+    text-decoration: none;
 }
 
-body .section_01 .navigation .btn h3:hover {
-    color: blue;
+body .section_01 .navigation .btn a:hover {
+    color: #21251f;
 }
 
 
-
-body .section_01 .content {
+body .section_01 .container {
     width: 100%;
-    height: 40vh;
+    height: 100vh;
     display: flex;
+    padding-top: 50px;
     align-items: center;
     justify-content: center;
+    background: #f5edd500;
     
 }
 
-body .section_01 .cont {
-    width: 80%;
-    height: 40vh;
+body .section_01 .container .content {
+    width: 38%;
+    height: 85vh;
+}
+
+body .section_01 .container .content .img-cont {
+    width: 30%;
+    height: 25vh;
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_01\ images/sonnie.avif);
+}
+
+body .section_01 .container .content .text {
+    width: 130%;
+    height: 20vh;
+    margin: 20px 0 50px 0; 
+}
+
+body .section_01 .container .content .text h1 {
+    font-weight: 400;
+    font-size: 4.7em;
+    line-height: 1em;
+}
+
+
+body .section_01 .container .content p {
+    font-size: .8em;
+    margin-bottom: 20px;
+}
+
+body .section_01 .container .content .btn {
+    width: 130px;
+    height: 40px;
+    transition: .5s;
     text-align: center;
-   
+    align-content: center;
+    background-color: #21251f;
 }
 
-body .section_01 .cont h1 {
-    font-size: 3em;
-    font-weight: 600;
-    line-height: 1.1em;
-}
-
-body .section_01 .cont .btn {
-    width: 100%;
-    height: 8vh;
-    display: flex;
-    margin-top: 10px;
-    align-items: center;
-    justify-content: center;
-}
-
-body .section_01 .cont .btn .get {
-    height: 6vh;
-    width: 130px;
-    display: flex;
-    transition: .5s;
-    margin-right: 10px;
-    border-radius: 20px;
-    align-items: center;
-    justify-content: center;
-    background-color: blue;
-}
-
-body .section_01 .cont .btn .get:hover {
+body .section_01 .container .content .btn:hover {
+    border: 2px solid #21251f;
     background: transparent;
-    border: 2px solid blue;
 }
 
-body .section_01 .cont .btn .get h3 {
-    color: white;
-    font-size: 1em;
+body .section_01 .container .content .btn a {
+    color: #f1e7c9;
     padding: 10px;
-}
-
-body .section_01 .cont .btn .get h3:hover {
-    color: blue;
-}
-
-body .section_01 .cont .btn .demo {
-    height: 6vh;
-    width: 130px;
-    display: flex;
     transition: .5s;
-    align-items: center;
-    border-radius: 20px;
-    justify-content: center;
-    border: 2px solid blue;
+    text-decoration: none;
 }
 
-body .section_01 .cont .btn .demo:hover {
-    background-color: blue;
-
-}
-
-body .section_01 .cont .btn .demo h3 {
-    color: blue;
-    font-size: 1em;
-    padding: 10px;
-}
-
-body .section_01 .cont .btn .demo h3:hover {
-    color: white;
+body .section_01 .container .content .btn a:hover {
+    color: #21251f;
 }
 
 
-
-body .section_01 .images {
-    gap: 20px;
-    width: 100%;
-    height: 61vh;
-    display: flex;
-    flex-wrap: wrap;
-    margin-top: 30px;
-}
-
-body .section_01 .images .box {
-    width: 207px;
-    height: 200px;
-    border-radius: 10px;
+body .section_01 .container .img {
+    width: 50%;
+    z-index: -1;
+    height: 70vh;
+    background-size: cover;
+    align-content: flex-end;
+    background-position: center;
+    background-image: url(images/Section_01\ images/carl.jpg);
 }
 
-body .section_01 .images .box_01 {
-    width: 150px;
+body .section_01 .container .img .small-img {
+    width: 25%;
+    height: 25vh;
+    margin: 0 0 -30px -85px;
     background-size: cover;
     background-position: center;
-    background-image: url(images/katie.jpg);
-}
-body .section_01 .images .box_02 {
-    width: 350px;
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/ninthgri.jpg);
-}
-body .section_01 .images .box_03 {
-    width: 160px;
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/gaston.jpg);
-}
-body .section_01 .images .box_04 {
-    width: 280px;
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/kateryna.jpg);
-}
-body .section_01 .images .box_05 {
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/surface.jpg);
-}
-body .section_01 .images .box_06 {
-    width: 160px;
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/christina.jpg);
-}
-body .section_01 .images .box_07 {
-    width: 380px;
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/kari.jpg);
-}
-body .section_01 .images .box_08 {
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/kelsey.jpg);
-}
-body .section_01 .images .box_09 {
-    width: 420px;
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/vitaly.jpg);
+    background-image: url(images/Section_01\ images/matea.avif);
 }
 
 
@@ -256,426 +177,527 @@ body .section_01 .sub-section_01 {
     width: 100%;
     height: 90vh;
     display: flex;
-    margin-top: 90px;
+    padding: 0 80px;
     align-items: center;
-    justify-content: center;
+    background-color: #f1e7c9;
+    justify-content: space-between;
 }
 
-body .section_01 .sub-section_01 .sub-content {
-    width: 45%;
+body .section_01 .sub-section_01 .img {
+    width: 37%;
+    height: 45vh;
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Sub-section_01\ images/photo.avif);
+}
+
+body .section_01 .sub-section_01 .text-img {
+    width: 60%;
     height: 75vh;
+    padding-top: 100px;
 }
 
-body .section_01 .sub-section_01 .sub-content h2 {
-    font-weight: 500;
-    font-size: 2.2em;
-    line-height: 1.2em;
-    margin-bottom: 20px;
+body .section_01 .sub-section_01 .text-img .text {
+    width: 100%;
+    height: 40vh;
 }
 
-body .section_01 .sub-section_01 .sub-content p {
-    font-size: 1.2em;
-    margin-bottom: 40px;
+body .section_01 .sub-section_01 .text-img .text h3 {
+    font-size: 2.7em;
+    font-weight: 600;
+    margin-bottom: 10px;
 }
 
-body .section_01 .sub-section_01 .sub-content .btn {
-    height: 6vh;
-    width: 180px;
-    display: flex;
-    border-radius: 20px;
-    align-items: center;
-    justify-content: center;
-    background-color: blue;
-    transition: .5s ease-in-out;
+body .section_01 .sub-section_01 .text-img .text .btn {
+    width: 150px;
+    height: 40px;
+    transition: .5s;
+    margin-top: 20px;
+    text-align: center;
+    align-content: center;
+    background-color: #21251f;
 }
 
-body .section_01 .sub-section_01 .sub-content .btn:hover {
+body .section_01 .sub-section_01 .text-img .text .btn:hover {
     background: transparent;
-    border: 2px solid blue;
+    border: 2px solid #21251f;
 }
 
-body .section_01 .sub-section_01 .sub-content .btn h3 {
-    color: white;
-    font-size: 1em;
+body .section_01 .sub-section_01 .text-img .text .btn a {
     transition: .5s;
     padding: 35px;
+    color: #f1e7c9;
+    text-decoration: none;
 }
 
-body .section_01 .sub-section_01 .sub-content .btn h3:hover {
-    color: blue;
+body .section_01 .sub-section_01 .text-img .text .btn a:hover {
+    color: #21251f;
 }
 
-body .section_01 .sub-section_01 .imgs {
-    width: 55%;
-    height: 85vh;
-    row-gap: 5px;
-    display: flex;
-    flex-wrap: wrap;
-    column-gap: 10px;
-}
-
-body .section_01 .sub-section_01 .imgs .box {
-    width: 330px;
-    height: 27vh;
-}
-
-body .section_01 .sub-section_01 .imgs .box_01 {
+body .section_01 .sub-section_01 .text-img .small-box {
+    width: 30%;
+    height: 20vh;
+    margin-left: auto;
     background-size: cover;
     background-position: center;
-    border-top-left-radius: 10px;
-    background-image: url(images/sub-images/bruce.jpg);
+    background-image: url(images/Sub-section_01\ images/kari.avif);
 }
-body .section_01 .sub-section_01 .imgs .box_02 {
-    background-size: cover;
-    background-position: center;
-    border-top-right-radius: 10px;
-    background-image: url(images/sub-images/divaris.jpg);
-}
-body .section_01 .sub-section_01 .imgs .box_03 {
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/sub-images/helena.jpg);
-}
-body .section_01 .sub-section_01 .imgs .box_04 {
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/sub-images/mahmudul.jpg);
-}
-body .section_01 .sub-section_01 .imgs .box_05 {
-    background-size: cover;
-    background-position: center;
-    border-bottom-left-radius: 10px;
-    background-image: url(images/sub-images/sanket.jpg);
-}
-body .section_01 .sub-section_01 .imgs .box_06 {
-    background-size: cover;
-    background-position: center;
-    border-bottom-right-radius: 10px;
-    background-image: url(images/sub-images/francis.jpg);
-}
-
 
 
 body .section_02 {
     width: 100%;
-    height: 80vh;
-    padding: 50px;
+    height: 330vh;
+    padding: 20px 80px;
+    background-color: #f1e7c9;
 }
 
-body .section_02 .key {
+body .section_02 .text-box {
     width: 100%;
-    height: 5vh;
+    height: 18vh;
+}
+
+body .section_02 .text-box h3 {
+    font-size: 2.5em;
+    font-weight: 600;
+    line-height: 1.1em;
     text-align: center;
-    align-content: center;
 }
 
-body .section_02 .text {
+body .section_02 .img-box {
+    gap: 20px;
     width: 100%;
-    height: 10vh;
-    text-align: center;
-    align-content: center;
-}
-
-body .section_02 .text h3 {
-    font-size: 2em;
-    font-weight: 500;
-}
-
-body .section_02 .imgs_cont {
-    width: 100%;
-    height: 55vh;
+    height: 160vh;
     display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+body .section_02 .img-box .box {
+    width: 49%;
+    height: 50vh;
+}
+
+body .section_02 .img-box .box_01 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_02\ images/getty.avif);
+}
+body .section_02 .img-box .box_02 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_02\ images/jasper.avif);
+}
+body .section_02 .img-box .box_03 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_02\ images/alex.avif);
+}
+
+body .section_02 .img-box .text {
+    padding: 20px;
+    background-color: #ffff ;
+}
+
+body .section_02 .img-box .text .img-text {
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    border: 2px solid #d6d6d6;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+}
+
+body .section_02 .img-box .text .img-text .circle {
+    width: 13%;
+    height: 10vh;
+    margin-right: 10px;
+    border-radius: 50px;
+}
+
+body .section_02 .img-box .text .img-text .circle_01 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_02\ images/male.avif);
+}
+body .section_02 .img-box .text .img-text .circle_02 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_02\ images/polina.avif);
+}
+body .section_02 .img-box .text .img-text .circle_03 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_02\ images/female.avif);
+}
+
+
+body .section_02 .img-box .text p {
+    margin: 20px 0;
+    font-size: 1.1em;
+}
+
+body .section_02 .img-box .text .icon {
+    color: #fa8e0a;
+}
+
+
+body .section_02 .sub-section_02 {
+    width: 100%;
+    height: 124vh;
+    margin-top: 100px;
+}
+
+body .section_02 .sub-section_02 .text {
+    width: 100%;
+    height: 18vh;
+}
+
+body .section_02 .sub-section_02 .text h3 {
+    font-size: 2.5em;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.1em;
+}
+
+body .section_02 .sub-section_02 .text-img {
+    gap: 30px;
+    width: 100%;
+    height: 105vh;
+    display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
 }
 
-body .section_02 .imgs_cont .box {
-    width: 290px;
-    height:  340px;
-    border-radius: 10px;
-    background-color: #f0f0f0;
+body .section_02 .sub-section_02 .text-img .box {
+    width: 47%;
+    height: 50vh;
+    display: flex;
+    justify-content: space-between;
 }
 
-body .section_02 .imgs_cont .box .img {
-    width: 100%;
-    height: 30vh;
-    border-radius: 10px;
+body .section_02 .sub-section_02 .text-img .box .img {
+    width: 45%;
+    height: 50vh;
+}
+
+body .section_02 .sub-section_02 .text-img .box .img_01 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_02\ images/emma.avif);
+}
+body .section_02 .sub-section_02 .text-img .box .img_02 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_02\ images/micheal.avif);
+}
+body .section_02 .sub-section_02 .text-img .box .img_03 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_02\ images/james.avif);
+}
+body .section_02 .sub-section_02 .text-img .box .img_04 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_02\ images/sophia.avif);
+}
+ 
+body .section_02 .sub-section_02 .text-img .box .txt {
+    width: 52%;
+    height: 50vh;
+    padding: 80px 0;
+    text-align: start;
+}
+
+body .section_02 .sub-section_02 .text-img .box .txt h3{
+    font-size: 2.1em;
+    font-weight: 400;
     margin-bottom: 10px;
 }
 
-body .section_02 .imgs_cont  .box_01 .img {
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/image-cont/surface.jpg);
+body .section_02 .sub-section_02 .text-img .box .txt .para {
+    font-size: 1.2em;
+    margin-bottom: 20px;
 }
-body .section_02 .imgs_cont  .box_02 .img {
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/image-cont/ella.jpg);
-}
-body .section_02 .imgs_cont  .box_03 .img {
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/image-cont/vitaly.jpg);
-}
-body .section_02 .imgs_cont  .box_04 .img {
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/image-cont/matheus.jpg);
-}
-
-body .section_02 .imgs_cont .box h3 {
-    font-weight: 500;
-    margin-left: 5px;
-}
-
-body .section_02 .imgs_cont .box p {
-    margin-left: 5px;
-}
-
 
 
 body .section_03 {
     width: 100%;
-    height: 180vh;
-    padding: 70px 50px;
+    height: 230vh;
+    padding: 100px 80px;
 }
 
 body .section_03 .text {
     width: 100%;
-    height: 10vh;
-    text-align: center;
-    align-content: center;
+    height: 13vh;
 }
 
 body .section_03 .text h3 {
+    font-size: 2.5em;
     font-weight: 600;
+    text-align: center;
+    line-height: 1.1em;
+}
+
+body .section_03 .img-text {
+    gap: 1em;
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    overflow-x: auto;
+    margin: 2em auto;
+    anchor-name: --image;
+    scroll-behavior: smooth;
+    scroll-marker-group: after;
+    scroll-snap-type: x mandatory;
+}
+
+body .section_03 .img-text::scroll-marker-group {
+    gap: .5em;
+    display: flex;
+    margin-top: -50px;
+    margin-bottom: 100px;
+    justify-content: center;
+}
+
+body .section_03 .img-text::-webkit-scrollbar {
+    display: none;
+}
+
+body .section_03 .img-text::scroll-button(right), body .section_03 .img-text::scroll-button(left) {
+    width: 50px;
+    height: 50px;
+    content: '→';
+    border: none;
+    position: fixed;
     font-size: 1.5em;
+    color: #21251f;
+    translate: -20px;
+    border-radius: 50%;
+    position-anchor: --image;
+    background-color: #f1e7c9;
+    position-area: right center;
 }
 
-body .section_03 .img-box {
+body .section_03 .img-text::scroll-button(left) {
+    content: '←';
+    translate: 20px;
+    position-area: left center;
+}
+
+
+body .section_03 .img-text::scroll-button(right):disabled, body .section_03 .img-text::scroll-button(left):disabled {
+    opacity: 0.5em;
+    box-shadow: 2px 2px #000000;
+}
+
+body .section_03 .img-text .box {
+    width: 40%;
+    height: 20em;
+    flex: 0 0 24em;
+    scroll-snap-align: start;
+}
+
+body .section_03 .img-text .box::scroll-marker {
+    content: '';
+    height: .5em;
+    width: .5em;
+    border-radius: 50%;
+    background-color: #f1e7c9;
+}
+
+body .section_03 .img-text .box::scroll-marker:target-current {
+    background-color: #21251f;
+}
+
+body .section_03 .img-text .box .img {
     width: 100%;
-    height: 55vh;
-    justify-content: space-between;
-    display: flex;align-items: center;
+    height: 50vh;
 }
 
-body .section_03 .img-box .box {
-    width: 290px;
-    height: 330px;
-    border-radius: 10px;
-    background-color: #f0f0f0;
+body .section_03 .img-text .box .img_01 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_03\ images/yogasculpt.avif);
+}
+body .section_03 .img-text .box .img_02 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_03\ images/mindfulyoga.avif);
+}
+body .section_03 .img-text .box .img_03 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_03\ images/dynamicvinasa.avif);
+}
+body .section_03 .img-text .box .img_04 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_03\ images/hathayoga.avif);
+}
+body .section_03 .img-text .box .img_05 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_03\ images/restorativeyoga.avif);
+}
+body .section_03 .img-text .box .img_06 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Section_03\ images/poweryoga.avif);
 }
 
-body .section_03 .img-box .box .img {
+body .section_03 .img-text .box .txt {
     width: 100%;
-    height: 30vh;
+    height: 25vh;
+    padding: 20px;
+    background-color: #f1e7c9;
+}
+
+body .section_03 .img-text .box .txt h3 {
+    font-weight: 600;
     margin-bottom: 10px;
-    border-radius: 10px;
 }
 
-body .section_03 .img-box .box_01 .img {
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/About-images/profile.avif);
-}
-body .section_03 .img-box .box_02 .img {
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/About-images/premiu.avif);
-}
-body .section_03 .img-box .box_03 .img {
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/About-images/premium.avif);
-}
-body .section_03 .img-box .box_04 .img {
-    background-size: cover;
-    background-position: center;
-    background-image: url(images/About-images/pre.avif);
+body .section_03 .img-text .box .txt p {
+    margin-bottom: 10px;
 }
 
-body .section_03 .img-box .box h3 {
-    font-weight: 500;
-    margin-left: 5px;
+body .section_03 .img-text .box .txt .time {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
-body .section_03 .img-box .box p {
-    margin-left: 5px;
+body .section_03 .img-text .box .txt .time .start {
+    font-weight: 600;
 }
 
 body .section_03 .sub-section_03 {
     width: 100%;
-    height: 80vh;
-    margin-top: 80px;
-}
-
-body .section_03 .sub-section_03 .cont {
-    width: 100%;
-    height: 20vh;
-    text-align: center;
-    align-content: center;
-}
-
-body .section_03 .sub-section_03 .cont h3 {
-    font-weight: 500;
-    font-size: 1.6em;
-    margin-top: 10px;
-    line-height: 1.1em;
-}
-
-body .section_03 .sub-section_03 .option-box {
-    width: 100%;
-    height: 60vh;
-    margin-top: 20px;
-    padding: 0 200px;
-}
-
-body .section_03 .sub-section_03 .option-box .box {
-    width: 100%;
-    height: 8vh;
+    height: 100vh;
     display: flex;
-    padding: 0 10px;
-    margin-bottom: 10px;
-    border-radius: 10px;
     align-items: center;
-    background-color: #f0f0f0;
     justify-content: space-between;
 }
 
-body .section_03 .sub-section_03 .option-box .box .icon {
-    font-size: 1.5em;
+body .section_03 .sub-section_03 .text {
+    width: 53%;
+    height: 40vh;
+}
+
+body .section_03 .sub-section_03  .text h3 {
+    text-align: start;
+    font-weight: 500;
+    font-size: 2.7em;
+    margin-bottom: 40px;
 }
 
 
 
+body .section_03 .sub-section_03 .text ul {
+    font-size: 1.2em;
+    margin-left: 20px;
+}
+
+
+body .section_03 .sub-section_03 .image {
+    width: 45%;
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/Sub-section_03\ image/yoga.avif);
+}
 
 body .section_04 {
     width: 100%;
-    height: 70vh;
-    color: white;
+    height: 80vh;
+    padding: 50px 80px;
+    background-color: #f1e7c9;
+}
+
+body .section_04 .text {
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+body .section_04 .text h3 {
+    font-size: 2.5em;
+    font-weight: 600;
+}
+
+body .section_04 .text .btn {
+    width: 160px;
+    height: 45px;
+    transition: .5s;
+    margin-top: 40px;
     text-align: center;
-    margin-bottom: 100px;
     align-content: center;
+    background-color: #21251f;
+}
+
+body .section_04 .text .btn:hover {
+    background: transparent;
+    border: 2px solid #21251f;
+}
+
+body .section_04 .text .btn p {
+    padding: 6px;
+    color: #ffff;
+    transition: .5s;
+}
+
+body .section_04 .text .btn p:hover {
+    color: #21251f;
+}
+
+body .section_04 .image-box {
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+body .section_04 .image-box .box{
+    width: 32%;
+    height: 45vh;
+}
+
+body .section_04 .image-box .box .img {
+    width: 100%;
+    height: 40vh;
+}
+
+body .section_04 .image-box .box .img_01 {
     background-size: cover;
     background-position: center;
-    background-image: url(images/image-cont/vitaly.jpg);
+    background-image: url(images/section_04/yogamat.avif);
+}
+body .section_04 .image-box .box .img_02 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/section_04/yogaapparel.avif);
+}
+body .section_04 .image-box .box .img_03 {
+    background-size: cover;
+    background-position: center;
+    background-image: url(images/section_04/yogastrap.avif);
 }
 
-body .section_04 h1 {
-    font-weight: 500;
-}
-body .section_04 p {
-   margin-bottom: 50px;
-}
-
-body .section_04 .btn {
-    width: 200px;
-    height: 45px;
-    margin: auto;
-    transition: .5s;
-    border-radius: 30px;
-    align-content: center;
-    background-color: blue;
-}
-
-body .section_04 .btn:hover {
-    background: transparent;
-    border: 2px solid blue;
-}
-
-
-body .section_04 .btn h3 {
-    font-size: .9em;
-    padding: 10px;
-}
-
-body .section_04 .btn h3:hover {
-    color: blue;
-}
-
-
-
-
-body .section_05 {
+body .section_04 .image-box .box .text {
     width: 100%;
-    height: 70vh;
+    height: 5vh;
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    padding: 50px 100px;
-    justify-content: center;
-    background-color: #e7e7e7;
+    justify-content: space-between;
 }
-
-body .section_05 .dotsbar {
-    width: 40%;
-    height: 40vh;
-    border: 2px solid #f0f0f0;
-    border-top: none; 
-    border-left: none;
-    border-right: none;
-}
-
-body .section_05 .dotsbar .logo {
-    width: 100%;
-    height: 6vh;
-    display: flex;
-    color: blue;
-}
-
-body .section_05 .dotsbar .logo .icon {
-    font-size: 2em;
-    margin-right: 1px;
-}
-
-body .section_05 .dotsbar .logo h3 {
-    font-weight: 500;
-}
-
-body .section_05 .dotsbar h3 {
-    font-weight: 500;
-}
-
-body .section_05 .items {
-    width: 60%;
-    height: 40vh;
-    display: flex;
-    border: 2px solid #f0f0f0;
-    border-top: none;
-    border-left: none;
-    border-right: none;
-}
-
-body .section_05 .items .box {
-    width: 200px;
-    height: 250px;
-}
-
-body .section_05 .items .box h3 {
-    font-weight: 500;
-    margin-bottom: 10px;
-}
-
-body .section_05 .items .box p {
-    margin-bottom: 15px;
-}
-
-body .section_05 .footer {
-    width: 100%;
-    height: 10vh;
-    text-align: center;
-    align-content: center;
-}
-
-body .section_05 .footer h3 {
-    font-size: 1em;
-}
-
-
-
-
-
 
 
 
